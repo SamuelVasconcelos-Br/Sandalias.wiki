@@ -2,7 +2,7 @@ Abaixo você verá a descrição e a organização dos widgets em cada tela do p
 
 ## Index
 
-![image](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/d085128c-120e-4aef-b55a-29d79e8ca7c4)
+![image](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/04328b8d-2dbe-457a-ab83-529fa440687c)
 
 ### 1 - Column:
 O widget **Column** organiza seus filhos verticalmente em uma coluna. É usado para alinhar e distribuir widgets um abaixo do outro.
