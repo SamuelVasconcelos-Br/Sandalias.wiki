@@ -171,6 +171,7 @@ O widget **Image.asset** é utilizado para exibir uma imagem que é carregada a 
 
 ## Animals
 
+![image](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/10f898c1-8852-4807-a7ab-9bbf1185e311)
 
 ### 1 - AppBar:
 O widget **AppBar** é uma barra de aplicação que normalmente aparece na parte superior da tela. Ele pode conter um título, ícones de ação e pode ser personalizado de várias maneiras para se adequar ao design do aplicativo.
