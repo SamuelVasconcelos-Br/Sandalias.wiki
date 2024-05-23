@@ -6,10 +6,16 @@
 ![image](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/0e7202cd-d47b-4fa4-93fd-2cae017c1af3)
 
 ###  1 - Column (Organização dos Itens):
-O widget Column organiza seus filhos verticalmente em uma coluna. É usado para alinhar e distribuir widgets um abaixo do outro. Os principais atributos incluem mainAxisAlignment para alinhamento ao longo do eixo principal (vertical) e crossAxisAlignment para alinhamento ao longo do eixo cruzado (horizontal).
+O widget Column organiza seus filhos verticalmente em uma coluna. É usado para alinhar e distribuir widgets um abaixo do outro. 
+Parâmetros:
+   * mainAxisAlignment: Define como os filhos devem ser alinhados ao longo do eixo principal (vertical).
+   * crossAxisAlignment: Define como os filhos devem ser alinhados ao longo do eixo cruzado (horizontal).
 
 ### 2 - Image.asset (Imagem de Fundo):
-O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem name para o caminho da imagem, width e height para definir dimensões, e fit para ajustar a imagem dentro do contêiner.
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ### 3 - ElevatedButton (Botão de Acessar)
 O widget ElevatedButton é um botão elevado que geralmente é usado para ações primárias. Possui um efeito de sombra que o destaca do plano de fundo. O principal atributo é onPressed, que define a função a ser chamada quando o botão é pressionado, e child, que define o conteúdo do botão, geralmente um texto ou ícone.
@@ -37,10 +43,15 @@ O widget Badge é usado para exibir uma pequena notificação ou contador de ite
 O widget Card é um contêiner com bordas arredondadas e uma sombra, usado para agrupar informações relacionadas.
 
 ### 7 - Image.asset:
-O widget Image.asset exibe uma imagem a partir dos ativos do aplicativo.
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ###  8 - ElevatedButton:
-O widget ElevatedButton é um botão elevado que destaca ações importantes. A versão com ícone (ElevatedButton.icon) permite adicionar um ícone ao lado do texto.
+O widget ElevatedButton é um botão elevado que destaca ações importantes. A versão com ícone (ElevatedButton.icon) permite adicionar um ícone ao lado do texto. Atributos importantes incluem:
+   * onPressed: A função a ser chamada quando o botão é pressionado.
+   * child: O conteúdo do botão, geralmente um texto ou ícone.
 
 ### 9 - Text:
 O widget Text exibe uma string de texto com opções de estilo.
@@ -64,8 +75,11 @@ O widget NavigationBar (ou BottomNavigationBar) é uma barra de navegação que 
 ### 5 - Badge:
 O widget Badge é usado para exibir uma pequena notificação ou contador sobre outro widget, como um ícone, para indicar a presença de novos itens ou eventos.
 
-###  6 - Image.asset:
-O widget Image.asset é utilizado para exibir uma imagem que é carregada a partir dos ativos do aplicativo. Ele permite exibir imagens armazenadas localmente no diretório de ativos do projeto.
+### 6 - Image.asset :
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ## Trails page
 
@@ -84,7 +98,10 @@ O widget NavigationBar (ou BottomNavigationBar) é uma barra de navegação que 
 O widget Badge é usado para exibir uma pequena notificação ou contador sobre outro widget, como um ícone, para indicar a presença de novos itens ou eventos.
 
 ### 5 - Image.asset:
-O widget Image.asset é utilizado para exibir uma imagem que é carregada a partir dos ativos do aplicativo. Ele permite exibir imagens armazenadas localmente no diretório de ativos do projeto.
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ### 6 - Common button:
 O widget Common button é um botão comum que pode ser personalizado e utilizado para acionar ações dentro do aplicativo. Ele pode conter texto, ícones ou ambos, e pode ser estilizado de acordo com as necessidades do projeto.
@@ -106,7 +123,10 @@ O widget NavigationBar (ou BottomNavigationBar) é uma barra de navegação que 
 O widget Badge é usado para exibir uma pequena notificação ou contador sobre outro widget, como um ícone, para indicar a presença de novos itens ou eventos.
 
 ### 5 - Image.asset:
-O widget Image.asset é utilizado para exibir uma imagem que é carregada a partir dos ativos do aplicativo. Ele permite exibir imagens armazenadas localmente no diretório de ativos do projeto.
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ## Animal page
 
@@ -122,7 +142,10 @@ O widget NavigationBar (ou BottomNavigationBar) é uma barra de navegação que 
 O widget Badge é usado para exibir uma pequena notificação ou contador sobre outro widget, como um ícone, para indicar a presença de novos itens ou eventos importantes.
 
 ### 4 - Image.asset:
-O widget Image.asset é utilizado para exibir uma imagem que é carregada a partir dos ativos do aplicativo. Ele permite exibir imagens armazenadas localmente no diretório de ativos do projeto.
+O widget Image.asset é utilizado para exibir uma imagem a partir dos ativos do aplicativo. Carrega imagens armazenadas localmente no diretório de ativos do projeto. Atributos importantes incluem:
+   * name: O caminho da imagem.
+   * width e height: Definem as dimensões da imagem.
+   * fit: Define como a imagem deve ser ajustada dentro do contêiner.
 
 ### 5 - Card:
 O widget Card é um contêiner com bordas arredondadas e uma sombra, geralmente usado para agrupar informações relacionadas, como textos, imagens e botões, de forma organizada e estilizada.
