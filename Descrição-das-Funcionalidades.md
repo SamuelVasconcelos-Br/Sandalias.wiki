@@ -1,11 +1,11 @@
-## Inicio:
+## Inicio
 
 ![Index - Tema Claro](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/df0fdbf1-6f56-4d55-916e-7af67d82d7a2)
 
 Temos uma tela de início relativamente simples, com um image.asset apresentando o nome da nossa aplicação junto de uma imagem representando sua temática geral. Esta tela eventualmente se tornará uma tela de login, mas por hora, ela possui apenas um common button que dá acesso ao aplicativo em si.
 
 
-## Principal:
+## Principal
 
 ![Home - Tema Claro](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/3452dcce-3887-43ba-8f6a-0e094ab87327)
 
@@ -22,7 +22,7 @@ No rodapé da aplicação, se encontra uma NavigationBar composta por Badges que
 Nesta tela se encontra o "perfil" da praia selecionada na tela principal. No topo temos um simples icon para retornar à tela principal, abaixo disso temos uma imagem panorâmica da área junto com seu nome, localização e icons de estrela indicando a avaliação geral do local. No meio da página está um resumo sobre o ambiente em geral, seguido de um slideshow mostrando imagens dando ênfase em locais espécificos do litoral. Finalizando a tela com os pontos de interesse nas redondezas, feito utilizando images e texts.
 
  
-## Espécies:
+## Espécies
 
 ![Espécies - Tema Claro (1)](https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/51c308d1-053f-405d-b990-a8bf5a90bbf8)
 
