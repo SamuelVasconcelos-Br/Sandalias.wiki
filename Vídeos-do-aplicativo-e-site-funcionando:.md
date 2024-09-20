@@ -14,6 +14,15 @@ https://github.com/user-attachments/assets/6ea72655-0caa-4343-b086-26d50701fdb9
 https://github.com/user-attachments/assets/e8c18af0-ef58-4fbf-a2a3-ef93218867bc
 
 
+
+# Navegação externa do flutter:
+
+
+
+https://github.com/user-attachments/assets/80f9f9bb-b7df-47e0-b0de-082611ef6d86
+
+
+
 # Vídeo do Web App em ASP.NET
 
 https://github.com/user-attachments/assets/f5096cae-fc19-49ed-bc73-eb462a418e5c
