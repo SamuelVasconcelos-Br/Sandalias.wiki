@@ -23,4 +23,9 @@ https://github.com/user-attachments/assets/f5096cae-fc19-49ed-bc73-eb462a418e5c
 https://github.com/user-attachments/assets/8917da2a-9ad4-49b0-b1c1-50de78132997
 
 
+# Vídeo do Código das Views
+
+
+https://github.com/user-attachments/assets/fe792990-a136-4f3b-938b-d06e49ce7d13
+
 
