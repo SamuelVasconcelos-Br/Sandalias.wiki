@@ -85,6 +85,8 @@ Classe criada para descrever as curiosidades dos animais.
 
 ![codigo praia 2](https://github.com/user-attachments/assets/4e8fe6e2-7f18-4078-84df-cc660713b508)
 
+Criação da tela dos Cards Praias, usando GridView
+
 ***
 
 ## Quarta tela (Card das trilhas)
@@ -93,6 +95,8 @@ Classe criada para descrever as curiosidades dos animais.
 
 ![Código trilha 2](https://github.com/user-attachments/assets/61f68d48-c127-402d-8ff0-6f76ca4c7344)
 
+Criação da tela dos Cards Trilhas, usando GridView
+
 ***
 
 ## Quinta tela (Tela Praia Maresias)
@@ -100,13 +104,15 @@ Classe criada para descrever as curiosidades dos animais.
 ![codigo praia espec 1](https://github.com/user-attachments/assets/b35c1dc6-967b-4582-bf83-ecb57bef1136)
 ![codigo praia espec 2](https://github.com/user-attachments/assets/ae09e967-99e0-4271-8578-ce731f2719e1)
 
+Criação da tela da Praia de Maresias
+
 ***
 
 ## Quinta tela (Tela Trilha das 7 praias)
 
 ![codigo trilha espec](https://github.com/user-attachments/assets/9d6af8be-64a0-44d6-83bf-8ed712f18be6)
 
-
+Criação da tela da Trilha dos 7 Praias
 ***
 
 # Demonstração das Telas do App
