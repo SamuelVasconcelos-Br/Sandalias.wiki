@@ -78,6 +78,13 @@ Código da Bottom Navigation Bar.
 Classe criada para descrever as curiosidades dos animais.
 
 ***
+
+## Terceira tela (Card das praias)
+
+![codigo praia 1](https://github.com/user-attachments/assets/a9d8405b-1fae-4d1d-9042-d49dadfb3740)
+
+
+
 # Demonstração das Telas do App
 
 https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/7308fc69-ef49-492c-b330-6ce1d90fa2d3
