@@ -108,11 +108,29 @@ Criação da tela da Praia de Maresias
 
 ***
 
-## Quinta tela (Tela Trilha das 7 praias)
+## Sétima tela (Tela Praia Enseada)
+
+![codigo praia espec 2-2](https://github.com/user-attachments/assets/008b1d1a-3916-4187-9b97-0684330033c0)
+![codigo praia espec 2-1](https://github.com/user-attachments/assets/d83a8653-88b7-436c-898c-528def21b82a)
+
+
+Criação da tela da Praia da Enseada
+
+***
+
+## Sétima tela (Tela Trilha das 7 praias)
 
 ![codigo trilha espec](https://github.com/user-attachments/assets/9d6af8be-64a0-44d6-83bf-8ed712f18be6)
 
 Criação da tela da Trilha dos 7 Praias
+***
+
+## Oitava tela (Tela Trilha do saco de bananas)
+
+![trilha espec 2](https://github.com/user-attachments/assets/1077a3b5-9125-499d-8df8-c3c4e5ee0e98)
+
+
+Criação da tela da Trilha do saco de bananas
 ***
 
 # Demonstração das Telas do App
