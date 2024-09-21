@@ -2,7 +2,11 @@
 
 
 
-https://github.com/user-attachments/assets/6ea72655-0caa-4343-b086-26d50701fdb9
+
+https://github.com/user-attachments/assets/827da0ea-558b-4172-9409-ed4908a06e82
+
+
+(tem outras duas telas além dessas, podem ser acessadas ao clicar no segundo card do praias.dart e no segundo card do trilhas.dart. Elas não couberam no vídeo)
 
 
 
