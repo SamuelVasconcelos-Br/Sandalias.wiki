@@ -22,6 +22,10 @@ https://github.com/user-attachments/assets/e8c18af0-ef58-4fbf-a2a3-ef93218867bc
 https://github.com/user-attachments/assets/80f9f9bb-b7df-47e0-b0de-082611ef6d86
 
 
+# Código da navegação externa do flutter:
+
+![print url](https://github.com/user-attachments/assets/fc9ec07f-c0b0-4bd5-8118-81e602da0edc)
+
 
 # Vídeo do Web App em ASP.NET
 
