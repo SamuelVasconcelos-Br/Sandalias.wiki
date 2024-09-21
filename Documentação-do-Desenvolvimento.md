@@ -108,7 +108,7 @@ Criação da tela da Praia de Maresias
 
 ***
 
-## Sétima tela (Tela Praia Enseada)
+## Sexta tela (Tela Praia Enseada)
 
 ![codigo praia espec 2-2](https://github.com/user-attachments/assets/008b1d1a-3916-4187-9b97-0684330033c0)
 ![codigo praia espec 2-1](https://github.com/user-attachments/assets/d83a8653-88b7-436c-898c-528def21b82a)
