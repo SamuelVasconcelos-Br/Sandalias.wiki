@@ -117,6 +117,6 @@ Criação da tela da Trilha dos 7 Praias
 
 # Demonstração das Telas do App
 
-https://github.com/SamuelVasconcelos-Br/Sandalias/assets/87132700/7308fc69-ef49-492c-b330-6ce1d90fa2d3
 
-Lamentamos, mas a gravação ficou no canto da tela. Pedimos desculpas...
+https://github.com/user-attachments/assets/bf185c81-bb82-47a3-9a59-78ede400f718
+
